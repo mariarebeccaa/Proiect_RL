@@ -1,0 +1,130 @@
+highway_best:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.995
+  epsilon_min: 0.1
+  network_sync_rate: 300
+  learning_rate: 0.0005
+  discount_factor: 0.99
+  hidden_layer_dim: 256
+
+more_features:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.998
+  epsilon_min: 0.1
+  network_sync_rate: 300
+  learning_rate: 0.0005
+  discount_factor: 0.99
+  hidden_layer_dim: 256
+
+highway_grayscale:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.995
+  epsilon_min: 0.1
+  network_sync_rate: 300
+  learning_rate: 0.0005
+  discount_factor: 0.99
+  hidden_layer_dim: 256
+
+highway_new:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.9995
+  epsilon_min: 0.1
+  network_sync_rate: 300
+  learning_rate: 0.0005
+  discount_factor: 0.98
+  hidden_layer_dim: 256
+
+highway_learning_rate:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.999
+  epsilon_min: 0.05
+  network_sync_rate: 250
+  learning_rate: 0.006
+  discount_factor: 0.99
+  hidden_layer_dim: 128
+
+highway_discount_factor:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.999
+  epsilon_min: 0.05
+  network_sync_rate: 250
+  learning_rate: 0.0005
+  discount_factor: 0.8
+  hidden_layer_dim: 128
+
+highway_smaller_layer:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.999
+  epsilon_min: 0.05
+  network_sync_rate: 500
+  learning_rate: 0.0005
+  discount_factor: 0.99
+  hidden_layer_dim: 128
+
+
+highway_smaller_layer_biggerlr:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.999
+  epsilon_min: 0.05
+  network_sync_rate: 500
+  learning_rate: 0.001
+  discount_factor: 0.99
+  hidden_layer_dim: 128
+
+highway_small_sync:
+  env_id: highway-v0
+  replay_memory_size: 100000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.999
+  epsilon_min: 0.05
+  network_sync_rate: 50
+  learning_rate: 0.0005
+  discount_factor: 0.99
+  hidden_layer_dim: 256
+
+highway_learning2:
+  env_id: highway-v0  
+  replay_memory_size: 10000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.9995
+  epsilon_min: 0.05
+  network_sync_rate: 10
+  learning_rate: 0.001
+  discount_factor: 0.99
+
+highway_learning2_sync:
+  env_id: highway-v0  
+  replay_memory_size: 10000
+  batch_size: 32
+  epsilon_init: 1
+  epsilon_decay: 0.9995
+  epsilon_min: 0.05
+  network_sync_rate: 500
+  learning_rate: 0.001
+  discount_factor: 0.99
